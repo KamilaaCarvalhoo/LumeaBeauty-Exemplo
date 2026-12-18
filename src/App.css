@@ -1,0 +1,435 @@
+
+/* =========================================
+   LÚMEA BEAUTY STUDIO
+   LUXURY BLACK & GOLD DESIGN SYSTEM
+========================================= */
+
+/* ROOT */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* MAIN */
+
+main {
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+/* SECTIONS */
+
+section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+}
+
+.section-dark {
+  background: #100e0c;
+  color: #f2eadc;
+}
+
+.section-soft {
+  background: #17130f;
+  color: #f2eadc;
+}
+
+.section-elevated {
+  background: #211b14;
+  color: #f2eadc;
+}
+
+/* TYPOGRAPHY */
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #c5a15b;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.section-eyebrow::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: #c5a15b;
+}
+
+.section-title {
+  color: #f2eadc;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 5vw, 76px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.section-title span {
+  color: #e2c17d;
+  font-style: italic;
+}
+
+.section-description {
+  max-width: 620px;
+  color: #b8aa96;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+/* GOLD DIVIDERS */
+
+.gold-divider {
+  width: 70px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #c5a15b,
+    transparent
+  );
+}
+
+.gold-divider-full {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(197, 161, 91, 0.4),
+    transparent
+  );
+}
+
+/* GOLD BUTTON */
+
+.btn-gold {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 52px;
+  padding: 14px 30px;
+
+  color: #21170c;
+  background: linear-gradient(
+    110deg,
+    #a77b35,
+    #e2c17d,
+    #c5a15b
+  );
+
+  border: 1px solid #e2c17d;
+  border-radius: 50px;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(197, 161, 91, 0.25);
+}
+
+.btn-gold:active {
+  transform: scale(0.97);
+}
+
+/* OUTLINE BUTTON */
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 50px;
+  padding: 13px 28px;
+
+  color: #e2c17d;
+  background: transparent;
+  border: 1px solid rgba(197, 161, 91, 0.4);
+  border-radius: 50px;
+
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+
+  transition: all 0.4s ease;
+}
+
+.btn-outline-gold:hover {
+  color: #100e0c;
+  background: #c5a15b;
+  border-color: #c5a15b;
+}
+
+/* LUXURY CARDS */
+
+.luxury-card {
+  position: relative;
+  overflow: hidden;
+
+  background: #211b14;
+  border: 1px solid rgba(197, 161, 91, 0.22);
+  border-radius: 18px;
+
+  transition:
+    transform 0.5s ease,
+    border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.luxury-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(197, 161, 91, 0.7);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.luxury-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.luxury-card:hover img {
+  transform: scale(1.05);
+}
+
+/* IMAGE FRAME */
+
+.luxury-image {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(197, 161, 91, 0.35);
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.luxury-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.luxury-image:hover img {
+  transform: scale(1.04);
+}
+
+/* GOLD TEXT */
+
+.gold-text {
+  color: #e2c17d;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(
+    110deg,
+    #a77b35,
+    #f4dfaa,
+    #c5a15b
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* GOLD GLOW */
+
+.gold-glow {
+  box-shadow: 0 0 35px rgba(197, 161, 91, 0.16);
+}
+
+.gold-glow-hover {
+  transition: box-shadow 0.4s ease;
+}
+
+.gold-glow-hover:hover {
+  box-shadow: 0 0 40px rgba(197, 161, 91, 0.22);
+}
+
+/* FORMS */
+
+.luxury-input {
+  display: block;
+  width: 100%;
+  min-height: 50px;
+  padding: 15px 18px;
+
+  color: #f2eadc;
+  background: #17130f;
+
+  border: 1px solid rgba(197, 161, 91, 0.28);
+  border-radius: 10px;
+
+  outline: none;
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.luxury-input:focus {
+  border-color: #c5a15b;
+  box-shadow: 0 0 0 3px rgba(197, 161, 91, 0.1);
+}
+
+.luxury-input::placeholder {
+  color: #897b68;
+}
+
+.luxury-input option {
+  color: #f2eadc;
+  background: #17130f;
+}
+
+.luxury-label {
+  display: block;
+  margin-bottom: 9px;
+
+  color: #c5a15b;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* DECORATIVE BACKGROUNDS */
+
+.luxury-background {
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(197, 161, 91, 0.09),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(197, 161, 91, 0.06),
+      transparent 35%
+    ),
+    #100e0c;
+}
+
+/* HOVER EFFECTS */
+
+.hover-gold {
+  transition: color 0.3s ease;
+}
+
+.hover-gold:hover {
+  color: #e2c17d;
+}
+
+/* SELECTION */
+
+::selection {
+  color: #100e0c;
+  background: #c5a15b;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #100e0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8f6a32;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a15b;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: clamp(38px, 10vw, 54px);
+  }
+
+  .section-eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.2em;
+  }
+
+  .section-description {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .btn-gold,
+  .btn-outline-gold {
+    min-height: 48px;
+    padding: 12px 22px;
+    font-size: 9px;
+  }
+
+  .luxury-card {
+    border-radius: 14px;
+  }
+
+  .luxury-image {
+    border-radius: 14px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #e2c17d;
+  outline-offset: 4px;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

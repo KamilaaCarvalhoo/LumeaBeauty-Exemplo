@@ -1,0 +1,175 @@
+
+{
+  "nav": {
+    "home": "Início",
+    "services": "Serviços",
+    "team": "Nossa equipe",
+    "gallery": "Galeria",
+    "contact": "Contato",
+    "book": "Agendar horário"
+  },
+  "hero": {
+    "eyebrow": "BELEZA · CUIDADO · EXPERIÊNCIA",
+    "title": "A beleza está nos detalhes.",
+    "description": "Um espaço para cuidar de você, reconectar-se e descobrir sua melhor versão.",
+    "button": "Conheça o estúdio",
+    "secondary": "Agendar experiência",
+    "location": "LISBOA · PORTUGAL"
+  },
+  "services": {
+    "eyebrow": "NOSSO UNIVERSO",
+    "title": "A arte de cuidar de você.",
+    "description": "Cada tratamento é uma experiência criada para realçar sua beleza e bem-estar.",
+    "explore": "EXPLORAR SERVIÇOS",
+    "discover": "DESCOBRIR MAIS",
+    "items": [
+      {
+        "number": "01",
+        "name": "Hair Design",
+        "description": "Cortes personalizados, penteados e tratamentos para revelar a beleza natural dos seus cabelos."
+      },
+      {
+        "number": "02",
+        "name": "Color Atelier",
+        "description": "Coloração, balayage e técnicas exclusivas para criar um resultado único."
+      },
+      {
+        "number": "03",
+        "name": "Beauty Rituals",
+        "description": "Rituais de cuidados faciais e beleza para reconectar você consigo mesma."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "O UNIVERSO LÚMEA",
+    "title": "Mais que beleza, uma experiência.",
+    "description": "Acreditamos que a beleza começa com cuidado, atenção e pequenos detalhes. Cada experiência é pensada para fazer você se sentir única.",
+    "quote": "A beleza é uma experiência.",
+    "button": "CONHEÇA NOSSA FILOSOFIA",
+    "note": "UM ESPAÇO CRIADO PARA VOCÊ"
+  },
+  "team": {
+    "eyebrow": "AS MÃOS POR TRÁS DA BELEZA",
+    "title": "Pessoas que fazem a diferença.",
+    "description": "Talento, sensibilidade e dedicação em cada detalhe.",
+    "role1": "Cabeleireira",
+    "role2": "Especialista em coloração",
+    "role3": "Especialista em estética",
+    "role4": "Especialista em beleza",
+    "description1": "Profissional dedicada aos cuidados e à beleza dos cabelos, com atenção aos detalhes e ao estilo de cada cliente.",
+    "description2": "Especialista em coloração, dedicada a ajudar cada cliente a encontrar uma cor que valorize sua beleza e personalidade.",
+    "description3": "Profissional da área de estética, com foco no cuidado, bem-estar e valorização da beleza.",
+    "description4": "Especialista em beleza, dedicada a oferecer cuidados personalizados e uma experiência acolhedora para cada cliente.",
+    "modalDescription": "Conheça um pouco mais sobre cada profissional da nossa equipe.",
+    "button": "CONHEÇA A EQUIPE",
+    "close": "Fechar janela"
+  },
+  "gallery": {
+    "eyebrow": "INSPIRAÇÃO LÚMEA",
+    "title": "A beleza, em todas as suas formas.",
+    "description": "Um universo de beleza, criatividade e pequenos detalhes que fazem a diferença.",
+    "quote": "Cada detalhe importa.",
+    "button": "AGENDAR MINHA EXPERIÊNCIA"
+  },
+  "colorLab": {
+    "intro": "Encontre o tom que reflete seu estilo. Explore nossas inspirações de cor e descubra seu próximo visual.",
+    "imageAlt": "Inspiração de beleza para o Color Lab",
+    "selectedTone": "Tom selecionado",
+    "inspiration": "Inspiração de cor",
+    "exploreTones": "Explore os tons",
+    "heading": "Qual será sua próxima cor?",
+    "description": "Selecione um tom para conhecer a inspiração e o serviço recomendado.",
+    "recommendedService": "Serviço recomendado",
+    "cta": "Consultar este tom",
+    "disclaimer": "Os resultados podem variar conforme a cor e a condição atual do cabelo. Recomendamos uma avaliação personalizada.",
+    "shades": {
+      "chocolate": {
+        "name": "Chocolate",
+        "description": "Um castanho profundo, elegante e luminoso.",
+        "service": "Coloração global"
+      },
+      "caramel": {
+        "name": "Caramelo",
+        "description": "Reflexos quentes que trazem dimensão e luminosidade.",
+        "service": "Balayage caramelo"
+      },
+      "copper": {
+        "name": "Acobreado",
+        "description": "Um tom vibrante, cheio de personalidade e calor.",
+        "service": "Coloração acobreada"
+      },
+      "honeyBlonde": {
+        "name": "Loiro mel",
+        "description": "Uma mistura dourada e suave, cheia de luminosidade.",
+        "service": "Balayage loiro mel"
+      },
+      "coolBlonde": {
+        "name": "Loiro frio",
+        "description": "Um loiro sofisticado com nuances mais frias.",
+        "service": "Mechas e matização"
+      },
+      "glossyBlack": {
+        "name": "Preto brilhante",
+        "description": "Um acabamento intenso, clássico e cheio de brilho.",
+        "service": "Coloração global"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "AGENDAMENTO",
+    "title": "Vamos cuidar de você?",
+    "description": "Conte para nós o que você gostaria de fazer. Preencha o formulário e enviaremos suas informações para o WhatsApp do estúdio.",
+    "highlight": "A beleza é uma experiência.",
+    "nameLabel": "Seu nome",
+    "namePlaceholder": "Como podemos te chamar?",
+    "serviceLabel": "Serviço desejado",
+    "servicePlaceholder": "Selecione um serviço",
+    "services": {
+      "cut": "Corte",
+      "color": "Coloração",
+      "treatment": "Tratamento capilar",
+      "styling": "Escova ou finalização",
+      "other": "Outro / gostaria de orientação"
+    },
+    "detailsLabel": "O que você gostaria de fazer?",
+    "detailsPlaceholder": "Conte um pouco sobre o resultado que deseja...",
+    "dateLabel": "Data de preferência",
+    "timeLabel": "Horário de preferência",
+    "submit": "Enviar para o WhatsApp",
+    "note": "O WhatsApp será aberto com sua mensagem pronta. Você ainda precisará confirmar o envio dentro do aplicativo.",
+    "message": {
+      "greeting": "Olá! Gostaria de solicitar um agendamento no LÚMEA Beauty Studio.",
+      "name": "Nome",
+      "service": "Serviço desejado",
+      "details": "O que gostaria de fazer",
+      "date": "Data de preferência",
+      "time": "Horário de preferência",
+      "notSpecified": "Ainda não definido"
+    },
+    "location": {
+      "eyebrow": "NOSSA LOCALIZAÇÃO",
+      "title": "Visite nosso espaço.",
+      "description": "Um ambiente acolhedor onde beleza, elegância e cuidado pessoal se encontram.",
+      "findUs": "ENCONTRE-NOS",
+      "city": "Lisboa, Portugal",
+      "address": "Praça do Comércio, Lisboa",
+      "note": "Localização ilustrativa para demonstração do site.",
+      "directions": "COMO CHEGAR",
+      "mapTitle": "Localização demonstrativa do LÚMEA em Lisboa"
+    }
+  },
+  "footer": {
+    "home": "Início",
+    "services": "Serviços",
+    "about": "Sobre nós",
+    "team": "Nossa equipe",
+    "gallery": "Galeria",
+    "contact": "Contato",
+    "description": "Uma experiência de beleza criada para celebrar sua individualidade, elegância e confiança.",
+    "navigation": "Navegação",
+    "contactTitle": "Entre em contato",
+    "contactDescription": "Será um prazer ajudar você a descobrir sua próxima experiência de beleza.",
+    "bookAppointment": "Agendar um horário",
+    "rights": "Todos os direitos reservados."
+  }
+}
