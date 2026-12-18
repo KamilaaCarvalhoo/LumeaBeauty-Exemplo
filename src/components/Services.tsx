@@ -12,10 +12,14 @@ import {
 import { useTranslation } from 'react-i18next'
 
 const images = [
-  '/services/one.jpg',
-  '/services/2.jpg',
-  '/services/3.jpg',
+  'services/one.jpg',
+  'services/2.jpg',
+  'services/3.jpg',
 ]
+
+// Gera caminhos compatíveis com localhost e GitHub Pages.
+const getServiceImage = (index: number) =>
+  `${import.meta.env.BASE_URL}${images[index]}`
 
 const details = {
   es: [
@@ -310,7 +314,7 @@ export default function Services() {
                 <div className="relative mb-7 rounded-2xl bg-gradient-to-br from-[#e2c17d] via-[#8f6a32] to-[#c5a15b] p-px shadow-[0_10px_40px_rgba(197,161,91,0.08)] transition-all duration-700 group-hover:shadow-[0_15px_50px_rgba(197,161,91,0.2)]">
                   <div className="relative aspect-[4/5] overflow-hidden rounded-[15px] bg-[#211b14]">
                     <img
-                      src={images[index]}
+                      src={getServiceImage(index)}
                       alt={service.name}
                       loading="lazy"
                       className="h-full w-full object-cover transition duration-1000 group-hover:scale-105"
@@ -410,7 +414,7 @@ export default function Services() {
                 {/* Imagem do modal */}
                 <div className="relative min-h-[280px] overflow-hidden lg:min-h-full">
                   <img
-                    src={images[selectedService]}
+                    src={getServiceImage(selectedService)}
                     alt={services[selectedService].name}
                     className="absolute inset-0 h-full w-full object-cover"
                   />

@@ -4,38 +4,42 @@ import { motion } from 'framer-motion'
 import { ArrowUpRight, Sparkles, Check } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
+// Caminhos relativos à pasta public, compatíveis com localhost e GitHub Pages.
 const shades = [
   {
     id: 'chocolate',
     color: '#59382b',
-    image: '/color-lab/chocolate.png',
+    image: 'color-lab/chocolate.png',
   },
   {
     id: 'caramel',
     color: '#b87945',
-    image: '/color-lab/caramelo.png',
+    image: 'color-lab/caramelo.png',
   },
   {
     id: 'copper',
     color: '#a94f2d',
-    image: '/color-lab/cobre.png',
+    image: 'color-lab/cobre.png',
   },
   {
     id: 'honeyBlonde',
     color: '#c99b55',
-    image: '/color-lab/loiro-mel.png',
+    image: 'color-lab/loiro-mel.png',
   },
   {
     id: 'coolBlonde',
     color: '#b9a98c',
-    image: '/color-lab/loiro-frio.png',
+    image: 'color-lab/loiro-frio.png',
   },
   {
     id: 'glossyBlack',
     color: '#292421',
-    image: '/color-lab/preto.png',
+    image: 'color-lab/preto.png',
   },
 ]
+
+const getShadeImage = (image: string) =>
+  `${import.meta.env.BASE_URL}${image}`
 
 export default function ColorLab() {
   const { t } = useTranslation()
@@ -83,7 +87,7 @@ export default function ColorLab() {
           <div className="group relative min-h-[440px] overflow-hidden border-b border-[#c5a15b]/20 lg:min-h-[650px] lg:border-b-0 lg:border-r">
             <motion.img
               key={currentShade.id}
-              src={currentShade.image}
+              src={getShadeImage(currentShade.image)}
               alt={t('colorLab.imageAlt')}
               initial={{ opacity: 0.35, scale: 1.04 }}
               animate={{ opacity: 1, scale: 1 }}

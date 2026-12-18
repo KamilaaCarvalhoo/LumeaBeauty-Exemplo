@@ -14,6 +14,8 @@ export default function Footer() {
 
   const currentYear = new Date().getFullYear()
 
+  const logoPath = `${import.meta.env.BASE_URL}lumea-logo.png`
+
   const links = [
     { label: t('footer.home', 'Home'), href: '#home' },
     { label: t('footer.services', 'Services'), href: '#services' },
@@ -38,8 +40,9 @@ export default function Footer() {
           <div>
             <a href="#home" className="inline-flex flex-col">
               <img
-                src="/lumea-logo.png"
+                src={logoPath}
                 alt="LÚMEA Beauty Studio"
+                loading="lazy"
                 className="mb-4 h-14 w-auto object-contain object-left"
               />
 

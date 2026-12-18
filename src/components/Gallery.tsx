@@ -138,9 +138,11 @@ export default function Gallery() {
     (photo) => !featuredIds.includes(photo.id),
   )
 
+  // Imagens locais em /public precisam respeitar a base do Vite
+  // para funcionar tanto no localhost quanto no GitHub Pages.
   const getImageSrc = (image: string) =>
     image.startsWith('/')
-      ? image
+      ? `${import.meta.env.BASE_URL}${image.replace(/^\/+/, '')}`
       : `https://images.unsplash.com/${image}?auto=format&fit=crop&w=1200&q=85`
 
   const getPhotoDetails = (photo: Photo) =>
