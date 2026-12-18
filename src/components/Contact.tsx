@@ -12,7 +12,6 @@ import {
 const WHATSAPP_NUMBER = '5511999999999'
 
 // Localização demonstrativa do LÚMEA
-const STUDIO_LOCATION = 'Praça do Comércio, Lisboa, Portugal'
 
 const MAP_EMBED_URL =
   'https://maps.google.com/maps?q=Pra%C3%A7a%20do%20Com%C3%A9rcio%2C%20Lisbon%2C%20Portugal&t=&z=15&ie=UTF8&iwloc=&output=embed'
