@@ -52,20 +52,23 @@ const translations = {
 export default function Intro({ onEnter }: IntroProps) {
   const { i18n } = useTranslation()
 
-  const currentLanguage = (i18n.language || 'en')
+  const currentLanguage = (i18n.language || 'pt')
     .toLowerCase()
     .split('-')[0]
 
   const activeLanguage =
     currentLanguage in translations
       ? (currentLanguage as keyof typeof translations)
-      : 'en'
+      : 'pt'
 
   const content = translations[activeLanguage]
 
   const changeLanguage = (language: string) => {
     void i18n.changeLanguage(language)
   }
+
+  // Caminho compatível com localhost e GitHub Pages
+  const logoPath = `${import.meta.env.BASE_URL}lumea-logo.png`
 
   return (
     <motion.section
@@ -95,6 +98,7 @@ export default function Intro({ onEnter }: IntroProps) {
         <div className="absolute inset-0 opacity-[0.07] [background-image:radial-gradient(#d9bd82_0.6px,transparent_0.6px)] [background-size:20px_20px]" />
 
         <div className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[#b58b47]/50 to-transparent" />
+
         <div className="absolute inset-x-8 bottom-0 h-px bg-gradient-to-r from-transparent via-[#b58b47]/40 to-transparent" />
       </div>
 
@@ -107,6 +111,7 @@ export default function Intro({ onEnter }: IntroProps) {
           className="hidden items-center gap-3 sm:flex"
         >
           <span className="h-px w-9 bg-[#c5a15b]" />
+
           <span className="text-[9px] tracking-[0.32em] text-[#c4a56b]">
             {content.top}
           </span>
@@ -156,10 +161,17 @@ export default function Intro({ onEnter }: IntroProps) {
 
                 <div className="overflow-hidden rounded-[48%_48%_14px_14px] border border-[#b58b47]/20 bg-[#17110b] p-3 sm:p-4">
                   <img
-                    src="/lumea-logo.png"
+                    src={logoPath}
                     alt="LÚMEA Beauty Studio"
                     draggable={false}
                     className="block h-auto max-h-[27dvh] w-auto max-w-[min(58vw,220px)] object-contain drop-shadow-[0_10px_25px_rgba(224,176,78,0.2)] sm:max-h-[35dvh] sm:max-w-[280px] lg:max-h-[65dvh] lg:max-w-[450px]"
+                    onError={(event) => {
+                      console.error(
+                        'Não foi possível carregar o logotipo:',
+                        logoPath,
+                      )
+                      event.currentTarget.style.visibility = 'hidden'
+                    }}
                   />
                 </div>
               </div>
@@ -219,7 +231,9 @@ export default function Intro({ onEnter }: IntroProps) {
           >
             <span className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/40 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
 
-            <span className="relative">{content.button}</span>
+            <span className="relative">
+              {content.button}
+            </span>
 
             <ArrowUpRight
               size={16}
@@ -230,6 +244,7 @@ export default function Intro({ onEnter }: IntroProps) {
           {/* SMALL NOTE */}
           <div className="mt-5 flex items-center gap-3 sm:mt-8">
             <span className="h-px w-7 bg-[#c5a15b]" />
+
             <span className="text-[7px] tracking-[0.27em] text-[#c0a574] sm:text-[8px]">
               {content.note}
             </span>
